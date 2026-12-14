@@ -1,6 +1,6 @@
 Hi, I am Jaziba Luqman.
 
-I am learning data analytics through the Google Data Analytics Professional Certificate. I have finished 3 of 8 courses and I am now on Course 4, Process Data from Dirty to Clean.
+I am learning data analytics through the Google Data Analytics Professional Certificate. I have finished 4 of 8 courses and I am now on Course 5, Analyze Data to Answer Questions.
 
 My skills are SQL, spreadsheets, data cleaning, data analysis and data visualisation.
 
